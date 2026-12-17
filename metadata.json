@@ -1,0 +1,6 @@
+{
+  "name": "Ladder-37 Studio",
+  "description": "Аналоговий синтезатор із ZDF-драбинчастим фільтром, підтримкою MPE, інтегрованим секвенсором, менеджментом пресетів та генератором VST3-плагіна (JUCE/C++) для REAPER на Windows і macOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
